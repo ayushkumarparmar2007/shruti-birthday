@@ -1,0 +1,30 @@
+const MEMORY_ENTRIES = [
+  { filename: 'IMG_20261230_115057.jpg', title: 'Golden Light', caption: 'Warm light and an effortless smile.', layout: 'layout-wide' },
+  { filename: 'IMG_20261230_115108.jpg', title: 'Quiet Grace', caption: 'A moment that stays gentle in memory.', layout: 'layout-portrait' },
+  { filename: 'IMG_20261230_115119.jpg', title: 'Unfiltered Joy', caption: 'Pure warmth captured without trying.', layout: 'layout-float-left' },
+  { filename: 'IMG_20261230_115131.jpg', title: 'Soft Afternoon', caption: 'Where time seems to slow down.', layout: 'layout-editorial' },
+  { filename: 'IMG_20261230_115205.jpg', title: 'In Full Bloom', caption: 'Every detail feels brighter with you.', layout: 'layout-center' },
+  { filename: 'IMG_20261230_115221.jpg', title: 'Evening Glow', caption: 'Holding onto the warmth of the day.', layout: 'layout-third' },
+  { filename: 'IMG-20261230-WA0004.jpg', title: 'A Gentle Glance', caption: 'The kind of stillness worth keeping.', layout: 'layout-third stagger' },
+  { filename: 'IMG-20261230-WA0005.jpg', title: 'Easy Laughter', caption: 'A smile that lights up the whole room.', layout: 'layout-third' },
+  { filename: 'IMG-20261230-WA0006.jpg', title: 'Shared Horizon', caption: 'Little moments that mean everything.', layout: 'layout-left-anchor' },
+  { filename: 'IMG-20261230-WA0007.jpg', title: 'Warmth in Frame', caption: 'Graceful, candid, and unforgettable.', layout: 'layout-overlap-right' },
+  { filename: 'IMG-20261230-WA0008.jpg', title: 'Soft Focus', caption: 'Everything else fades gently behind.', layout: 'layout-wide' },
+  { filename: 'IMG-20261230-WA0009.jpg', title: 'Golden Hour', caption: 'Sunlight resting just right.', layout: 'layout-portrait' },
+  { filename: 'IMG-20261230-WA0010.jpg', title: 'A Favorite Day', caption: 'One of those frames you never tire of.', layout: 'layout-center' },
+  { filename: 'IMG-20261230-WA0011.jpg', title: 'Stillness', caption: 'Calm, radiant, and effortlessly you.', layout: 'layout-third' },
+  { filename: 'IMG-20261230-WA0012.jpg', title: 'Sweet Company', caption: 'Days that feel like poetry.', layout: 'layout-third stagger' },
+  { filename: 'IMG-20261230-WA0013.jpg', title: 'Amber Dusk', caption: 'Warm evenings and lingering smiles.', layout: 'layout-third' },
+  { filename: 'IMG-20261230-WA0014.jpg', title: 'Pure Radiance', caption: 'Timeless warmth in a single frame.', layout: 'layout-left-anchor' },
+  { filename: 'IMG-20261230-WA0015.jpg', title: 'Always Yours', caption: 'Here is to every chapter ahead, Shruti.', layout: 'layout-overlap-right' },
+];
+
+export const PHOTOS = MEMORY_ENTRIES.map((item, index) => ({
+  id: index + 1,
+  roman: String(index + 1).padStart(2, '0'),
+  filename: item.filename,
+  src: `${import.meta.env.BASE_URL}photos/${item.filename}`,
+  title: item.title,
+  caption: item.caption,
+  layout: item.layout,
+}));
